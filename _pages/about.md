@@ -64,7 +64,6 @@ Academic Profiles
 [ <a target="_blank" href="https://www.scopus.com/authid/detail.uri?authorId=57220745742">Scopus</a> ]
 [ <a target="_blank" href="https://www.lens.org/lens/profile/629976571/scholar">Lens</a> ]
 [ <a target="_blank" href="https://app.dimensions.ai/details/entities/publication/author/ur.015542601301.99">Dimensions</a> ]
-[ <a target="_blank" href="https://explore.openalex.org/authors/a5079667303">OpenAlex</a> ]
 [ <a target="_blank" href="https://figshare.com/authors/Attila_Biro/12270197">figshare</a> ]
 [ <a target="_blank" href="https://sciprofiles.com/profile/biroattila">Sci Profiles</a> ]
 [ <a target="_blank" href="https://www.semanticscholar.org/author/Attila-Bir%C3%B3/2037434941">Semantic Scholar</a> ]
@@ -115,6 +114,8 @@ Social Profiles
 [ <a target="_blank" href="https://www.cloudskillsboost.google/public_profiles/e6f385fa-6214-4daa-a63c-2647c72ffa43">Google Cloud Skills Boost</a> ]
 [ <a target="_blank" href="https://substack.com/@biroka">Substack</a> ]
 [ <a target="_blank" href="https://mitcio.com/members/34798389">MIT CIO Community</a> ]
+[ <a target="_blank" href="https://www.krown.me/biroattila">Krown</a> ]
+
 
 
 
